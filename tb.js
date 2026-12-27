@@ -12,10 +12,9 @@ function run() {
     var baseUrl = t.baseurl || '';
     var scheme = t.scheme || 'taobao://m.taobao.com/tbopen/index.html?h5Url=';
     var mainUrl = oneTask.main || 'taobao://m.taobao.com/tbopen/index.html?h5Url=https%3A%2F%2Fm.taobao.com';
-    var wait = Number(t.wait || 20);
+    var wait = Number(t.wait || 15);
     var mainIndex = Number(t.mainIndex || 0);
 
-    // 前置任务
     before.forEach(function (b) {
       if (!b || !b.url) return;
       var raw = b.url.indexOf('http') === 0 ? b.url : ('https' + b.url);
@@ -25,22 +24,29 @@ function run() {
       });
     });
 
-    // 进入主页
     data.push({ url: mainUrl, wait: 5 });
 
-    // 逐条任务
     items.forEach(function (line, i) {
       var parts = String(line || '').trim().split(/\s+/);
       if (!parts[0]) return;
       var url = baseUrl;
-      parts.forEach(function (p, idx) {
-        url = url.replace(new RegExp('占位参数' + (idx + 1), 'g'), p);
-      });
+      var itemWait = wait;
+      // 格式: deliveryId implId [sceneId] [wait]
+      url = url.replace(/占位参数1/g, parts[0] || '');
+      url = url.replace(/占位参数2/g, parts[1] || '');
+      if (parts[2]) {
+        url = url.replace(/占位参数3/g, parts[2]);
+      } else {
+        url = url.replace(/占位参数3/g, '5365');
+      }
+      if (parts[3]) {
+        itemWait = Number(parts[3]) || wait;
+      }
       if (url.indexOf('://') === 0) url = 'https' + url;
 
       data.push({
         url: scheme + encodeURIComponent(url),
-        wait: (mainIndex > 0 && (i + 1) % mainIndex === 0) ? wait + 3 : wait
+        wait: (mainIndex > 0 && (i + 1) % mainIndex === 0) ? itemWait + 3 : itemWait
       });
 
       if (mainIndex > 0 && (i + 1) % mainIndex === 0) {
@@ -48,7 +54,6 @@ function run() {
       }
     });
 
-    // 回到主页结束
     data.push({ url: oneTask.endpage || mainUrl, wait: 5 });
   });
 
