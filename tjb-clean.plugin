@@ -1,12 +1,15 @@
 #!name = 淘金币纯净版
-#!desc = 将原版淘金币快捷指令配置重定向到个人 GitHub 仓库 (2478641181/tjb-clean)，并用 JS 屏蔽推广/红包短码接口。
+#!desc = 将原版淘金币快捷指令配置替换为动态实时任务列表（需填写个人 Cookie），留空或过期自动回退至个人 GitHub 仓库 tjb.json，并用 JS 屏蔽推广/红包短码接口。
 #!author = 2478641181
 #!homepage = https://github.com/2478641181/tjb-clean
 #!icon = https://img.alicdn.com/tfs/TB1_uT8a5ERMeJjSspiXXbZLFXa-143-59.png
 
+[Argument]
+tb_cookie = input, "", tag = 淘宝 Cookie（可选）, desc = 填入含 _m_h5_tk 的 Cookie 即可每次运行动态拉取待完成任务；留空则直接读取 GitHub 仓库里的 tjb.json
+
 [Script]
-# 拦截原版 tjb.json，直接由 JS 返回 GitHub 仓库里的纯净版 tjb.json
-http-request ^https:\/\/raw\.gitcode\.com\/Oemers\/TTTASK\/raw\/main\/src\/taobao\/new\/tjb\.json script-path=https://raw.githubusercontent.com/2478641181/tjb-clean/main/loon/tjb_clean.js, tag=淘金币纯净配置替换, timeout=15
+# 拦截原版 tjb.json，动态拉取待完成任务（失败或未填 Cookie 时自动回退到 GitHub 静态配置）
+http-request ^https:\/\/raw\.gitcode\.com\/Oemers\/TTTASK\/raw\/main\/src\/taobao\/new\/tjb\.json script-path=https://raw.githubusercontent.com/2478641181/tjb-clean/main/loon/tjb_clean.js, tag=淘金币动态任务更新, timeout=20, argument=[{tb_cookie}]
 
 # 拦截推广/红包短码接口，返回空 JSON {}
 http-request ^https:\/\/ctt1818\.com\/tjb\/get_tjb_b\.php script-path=https://raw.githubusercontent.com/2478641181/tjb-clean/main/loon/tjb_clean.js, tag=淘金币推广接口屏蔽, timeout=10
