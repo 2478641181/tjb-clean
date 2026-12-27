@@ -24,8 +24,13 @@ const reqUrl = ($request && $request.url) || "";
 
 function getCookie() {
   try {
-    if (typeof $argument !== "undefined" && $argument && $argument.tb_cookie) {
-      return String($argument.tb_cookie).trim();
+    if (typeof $argument !== "undefined" && $argument) {
+      if (typeof $argument === "string") {
+        const s = $argument.trim();
+        if (s && s !== "{tb_cookie}") return s;
+      } else if ($argument.tb_cookie) {
+        return String($argument.tb_cookie).trim();
+      }
     }
   } catch (e) {}
   try {
@@ -86,6 +91,9 @@ function replyJson(obj) {
 
 function fallbackToGitHub(reason) {
   console.log("[tjb-clean] 回退到 GitHub 静态配置: " + reason);
+  try {
+    $notification.post("淘金币纯净版", "已拦截配置（回退 GitHub）", reason);
+  } catch (e) {}
   $httpClient.get({ url: CLEAN_CONFIG_URL + "?t=" + Date.now(), timeout: 10 }, function (err, resp, data) {
     if (err || !data || !resp || resp.status !== 200) {
       $done({});
@@ -365,7 +373,23 @@ function md5(string) {
 
 // ---------- 入口 ----------
 if (reqUrl.indexOf("ctt1818.com/tjb/get_tjb_b.php") !== -1) {
+  console.log("[tjb-clean] 已拦截推广接口 ctt1818.com");
   replyJson({});
+} else if (reqUrl.indexOf("raw.gitcode.com/Oemers/TTTASK/raw/main/src/taobao/tbck/tb.txt") !== -1) {
+  console.log("[tjb-clean] 已拦截原版 tb.txt，替换为 GitHub 纯净 tb.js");
+  $httpClient.get({ url: TB_JS_URL + "?t=" + Date.now(), timeout: 10 }, function (err, resp, data) {
+    if (err || !data || !resp || resp.status !== 200) {
+      $done({});
+      return;
+    }
+    $done({
+      response: {
+        status: 200,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+        body: data
+      }
+    });
+  });
 } else if (reqUrl.indexOf("raw.gitcode.com/Oemers/TTTASK/raw/main/src/taobao/new/tjb.json") !== -1) {
   const cookieStr = getCookie();
   if (cookieStr) {
