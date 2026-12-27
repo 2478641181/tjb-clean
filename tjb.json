@@ -1,0 +1,46 @@
+{
+  "activity": {
+    "tip": "淘金币任务（纯净版）\n全部运行完再看完成度",
+    "vvv": 1,
+    "shortcut": "",
+    "list": [
+      "开始任务"
+    ],
+    "mapping": {
+      "开始任务": {
+        "type": "task",
+        "key": [
+          "赚金币"
+        ]
+      }
+    },
+    "taskList": [
+      "赚金币"
+    ]
+  },
+  "taskData": {
+    "tag": "tjb_clean",
+    "common": {
+      "url": "https://raw.githubusercontent.com/2478641181/tjb-clean/main/tb.js"
+    },
+    "赚金币": {
+      "type": "task1",
+      "endpage": "taobao://m.taobao.com/tbopen/index.html?h5Url=https%3A%2F%2Fm.taobao.com",
+      "main": "taobao://m.taobao.com/tbopen/index.html?h5Url=https%3A%2F%2Fm.taobao.com",
+      "endMessage": "淘金币任务结束",
+      "task": {
+        "tag": "tjb_clean",
+        "scheme": "taobao://m.taobao.com/tbopen/index.html?h5Url=",
+        "baseurl": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=占位参数1&sceneId=5365&hd_from_id=100089&implId=占位参数2",
+        "wait": 20,
+        "mainIndex": 3,
+        "before": [],
+        "item": [
+          "44733 other_1608_752018_44733_0",
+          "67396 other_2125_2017005_67396_0",
+          "82177 other_2125_2503009_82177_0"
+        ]
+      }
+    }
+  }
+}
