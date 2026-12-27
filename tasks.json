@@ -1,0 +1,21 @@
+{
+  "main": "https://m.taobao.com",
+  "default_wait": 20,
+  "tasks": [
+    {
+      "name": "任务 1 (44733)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=44733&sceneId=5365&hd_from_id=100089&implId=other_1608_752018_44733_0",
+      "wait": 20
+    },
+    {
+      "name": "任务 2 (67396)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=67396&sceneId=5365&hd_from_id=100089&implId=other_2125_2017005_67396_0",
+      "wait": 20
+    },
+    {
+      "name": "任务 3 (82177)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=82177&sceneId=5365&hd_from_id=100089&implId=other_2125_2503009_82177_0",
+      "wait": 20
+    }
+  ]
+}
