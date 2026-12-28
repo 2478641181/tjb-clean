@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 08:59",
+  "updated_at": "2026-12-28 09:03",
   "main": "https://m.taobao.com",
   "default_wait": 15,
   "tasks": [
@@ -19,8 +19,8 @@
       "wait": 10
     },
     {
-      "name": "玩一玩修仙小游戏 (103338)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=103338&sceneId=5365&hd_from_id=100089&implId=other_1457_3352004_103338_0",
+      "name": "玩三国冰河时代游戏 (103338)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=103338&sceneId=5365&hd_from_id=100089&implId=other_1457_3267022_103338_0",
       "wait": 10
     },
     {
