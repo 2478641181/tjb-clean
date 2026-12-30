@@ -1,69 +1,119 @@
 {
-    "taskData":  {
-                     "common":  {
-                                    "url":  "https://raw.githubusercontent.com/2478641181/tjb-clean/main/tb.js"
-                                },
-                     "赚金币":  {
-                                 "main":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
-                                 "task":  {
-                                              "tag":  "tjb_clean",
-                                              "item":  [
-                                                           "95179 other_1459_0_95179_0 5365 17 100089 2",
-                                                           "79626 other_1459_0_79626_9 5365 17 100089 1"
-                                                       ],
-                                              "mainIndex":  1,
-                                              "baseurl":  "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES\u0026deliveryId=占位参数1\u0026sceneId=占位参数3\u0026hd_from_id=占位参数4\u0026implId=占位参数2",
-                                              "before":  [
-
-                                                         ],
-                                              "wait":  17,
-                                              "scheme":  "taobao://m.taobao.com/tbopen/index.html?h5Url="
-                                          },
-                                 "endpage":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
-                                 "endMessage":  "赚金币结束",
-                                 "type":  "task1"
-                             },
-                     "芭芭农场":  {
-                                  "main":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
-                                  "task":  {
-                                               "tag":  "tjb_clean",
-                                               "item":  [
-                                                            "43394 other_1395_1027006_43394_9 4973 17 100085 1"
-                                                        ],
-                                               "mainIndex":  1,
-                                               "baseurl":  "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES\u0026deliveryId=占位参数1\u0026sceneId=占位参数3\u0026hd_from_id=占位参数4\u0026implId=占位参数2",
-                                               "before":  [
-
-                                                          ],
-                                               "wait":  17,
-                                               "scheme":  "taobao://m.taobao.com/tbopen/index.html?h5Url="
-                                           },
-                                  "endpage":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
-                                  "endMessage":  "芭芭农场结束",
-                                  "type":  "task1"
-                              },
-                     "tag":  "tjb_clean"
-                 },
     "activity":  {
-                     "taskList":  [
-                                      "赚金币",
-                                      "芭芭农场"
-                                  ],
-                     "vvv":  1,
+                     "tip":  "淘宝多活动免维护版\n基准日期：2026-12-30（自动按天推算周期）\n赚金币:39种/105次 | 芭芭农场:14种/23次",
                      "baseDate":  "2026-12-30",
+                     "vvv":  1,
                      "shortcut":  "",
-                     "tip":  "今日收尾测试版（剩余4次）\n基准日期：2026-12-30\n赚金币:2种/3次 | 芭芭农场:1种/1次",
                      "list":  [
                                   "开始全部任务"
                               ],
                      "mapping":  {
                                      "开始全部任务":  {
+                                                    "type":  "task",
                                                     "key":  [
                                                                 "赚金币",
                                                                 "芭芭农场"
-                                                            ],
-                                                    "type":  "task"
+                                                            ]
                                                 }
-                                 }
+                                 },
+                     "taskList":  [
+                                      "赚金币",
+                                      "芭芭农场"
+                                  ]
+                 },
+    "taskData":  {
+                     "tag":  "tjb_clean",
+                     "common":  {
+                                    "url":  "https://raw.githubusercontent.com/2478641181/tjb-clean/main/tb.js"
+                                },
+                     "赚金币":  {
+                                 "type":  "task1",
+                                 "endpage":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
+                                 "main":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
+                                 "endMessage":  "赚金币结束",
+                                 "task":  {
+                                              "tag":  "tjb_clean",
+                                              "scheme":  "taobao://m.taobao.com/tbopen/index.html?h5Url=",
+                                              "baseurl":  "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES\u0026deliveryId=占位参数1\u0026sceneId=占位参数3\u0026hd_from_id=占位参数4\u0026implId=占位参数2",
+                                              "wait":  17,
+                                              "mainIndex":  1,
+                                              "before":  [
+
+                                                         ],
+                                              "item":  [
+                                                           "106046 other_1459_3414001_106046_0 5365 17 100089 5",
+                                                           "108812 other_1459_3536010_108812_0 5365 10 100089 1",
+                                                           "65214 count_1459_1947006_65214_0 5365 10 100089 1",
+                                                           "79084 other_1459_0_79084_0 5365 17 100089 10",
+                                                           "79147 other_1459_0_79147_0 5365 17 100089 3",
+                                                           "79156 other_1459_0_79156_0 5365 17 100089 3",
+                                                           "79157 other_1459_0_79157_0 5365 17 100089 3",
+                                                           "79158 other_1459_0_79158_0 5365 20 100089 1",
+                                                           "79626 other_1459_0_79626_0 5365 17 100089 10",
+                                                           "85202 count_1459_2617007_85202_0 5365 10 100089 1",
+                                                           "88659 other_1459_0_88659_0 5365 17 100089 3",
+                                                           "88969 count_1459_308003_88969_0 5365 10 100089 1",
+                                                           "94442 other_1459_2961012_94442_0 5365 10 100089 1",
+                                                           "81992 other_1459_2525004_81992_0 8399 20 100089 1",
+                                                           "94328 other_387_2756002_94328_0 9448 10 100089 1",
+                                                           "104787 other_1459_3470029_104787_0 9623 10 100089 1",
+                                                           "106557 other_1459_3469004_106557_0 9623 17 100089 2",
+                                                           "44744 other_1615_1662003_44744_0 9623 10 100089 1",
+                                                           "59800 other_1459_1815002_59800_0 9623 10 100089 1",
+                                                           "68042 other_1459_2004036_68042_0 9623 10 100089 1",
+                                                           "79268 count_1459_2888004_79268_0 9623 10 100089 1",
+                                                           "81835 other_1459_2489034_81835_0 9623 10 100089 1",
+                                                           "88134 other_1459_2330018_88134_0 9623 10 100089 1",
+                                                           "91112 count_1459_2851003_91112_0 9623 10 100089 1",
+                                                           "94970 count_1459_2987013_94970_0 9623 10 100089 1",
+                                                           "95175 count_1459_3019002_95175_0 9623 10 100089 1",
+                                                           "96302 other_1459_3025003_96302_0 9623 10 100089 1",
+                                                           "96826 other_1459_3061002_96826_0 9623 17 100089 2",
+                                                           "96828 other_1459_3061002_96828_0 9623 17 100089 3",
+                                                           "96830 other_1459_3061002_96830_0 9623 17 100089 5",
+                                                           "96831 other_1459_3061002_96831_0 9623 17 100089 8",
+                                                           "98168 other_1459_3071015_98168_0 9623 10 100089 1",
+                                                           "98688 other_1459_3061002_98688_0 9623 17 100089 10",
+                                                           "98972 other_1459_3061002_98972_0 9623 17 100089 6",
+                                                           "99075 other_1459_0_99075_0 9741 17 100089 3",
+                                                           "99076 other_1459_0_99076_0 9741 20 100089 1",
+                                                           "99077 other_1459_0_99077_0 9741 17 100089 2",
+                                                           "99078 other_1459_0_99078_0 9741 17 100089 4",
+                                                           "95179 other_1459_0_95179_0 5365 17 100089 2"
+                                                       ]
+                                          }
+                             },
+                     "芭芭农场":  {
+                                  "type":  "task1",
+                                  "endpage":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
+                                  "main":  "taobao://m.taobao.com/tbopen/index.html?h5Url=https://m.taobao.com",
+                                  "endMessage":  "芭芭农场结束",
+                                  "task":  {
+                                               "tag":  "tjb_clean",
+                                               "scheme":  "taobao://m.taobao.com/tbopen/index.html?h5Url=",
+                                               "baseurl":  "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES\u0026deliveryId=占位参数1\u0026sceneId=占位参数3\u0026hd_from_id=占位参数4\u0026implId=占位参数2",
+                                               "wait":  17,
+                                               "mainIndex":  1,
+                                               "before":  [
+
+                                                          ],
+                                               "item":  [
+                                                            "43394 other_1395_1027006_43394_0 4973 17 100085 10",
+                                                            "100837 count_1459_3189025_100837_0 5387 10 100085 1",
+                                                            "100921 count_48_2823003_100921_0 5387 10 100085 1",
+                                                            "107708 other_1459_3433002_107708_0 5387 10 100085 1",
+                                                            "45287 linked_2220_1_45287_0 5387 10 100085 1",
+                                                            "45292 other_2205_0_45292_0 5387 10 100085 1",
+                                                            "71790 other_1459_481002_71790_0 5387 10 100085 1",
+                                                            "81209 count_1459_3298005_81209_0 5387 10 100085 1",
+                                                            "92055 other_1459_2844001_92055_0 5387 10 100085 1",
+                                                            "99031 other_1459_3153004_99031_0 5387 10 100085 1",
+                                                            "56157 other_1459_1469016_56157_0 6616 10 100085 1",
+                                                            "56158 other_1459_1465026_56158_0 6616 10 100085 1",
+                                                            "56167 other_1459_1560026_56167_0 6616 10 100085 1",
+                                                            "57031 other_1459_1784007_57031_0 6758 10 100085 1"
+                                                        ]
+                                           }
+                              }
                  }
 }
