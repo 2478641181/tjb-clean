@@ -8,9 +8,8 @@
                                  "task":  {
                                               "tag":  "tjb_clean",
                                               "item":  [
-                                                           "79084 other_1459_0_79084_6 5365 17 100089 4",
-                                                           "79626 other_1459_0_79626_6 5365 17 100089 4",
-                                                           "98688 other_1459_3061002_98688_9 9623 17 100089 3"
+                                                           "95179 other_1459_0_95179_0 5365 17 100089 2",
+                                                           "79626 other_1459_0_79626_9 5365 17 100089 1"
                                                        ],
                                               "mainIndex":  1,
                                               "baseurl":  "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES\u0026deliveryId=占位参数1\u0026sceneId=占位参数3\u0026hd_from_id=占位参数4\u0026implId=占位参数2",
@@ -29,7 +28,7 @@
                                   "task":  {
                                                "tag":  "tjb_clean",
                                                "item":  [
-                                                            "43394 other_1395_1027006_43394_6 4973 17 100085 4"
+                                                            "43394 other_1395_1027006_43394_9 4973 17 100085 1"
                                                         ],
                                                "mainIndex":  1,
                                                "baseurl":  "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES\u0026deliveryId=占位参数1\u0026sceneId=占位参数3\u0026hd_from_id=占位参数4\u0026implId=占位参数2",
@@ -53,7 +52,7 @@
                      "vvv":  1,
                      "baseDate":  "2026-12-30",
                      "shortcut":  "",
-                     "tip":  "今日未完成测试版（验证新 tb.js）\n基准日期：2026-12-30\n赚金币:3种/11次 | 芭芭农场:1种/4次",
+                     "tip":  "今日收尾测试版（剩余4次）\n基准日期：2026-12-30\n赚金币:2种/3次 | 芭芭农场:1种/1次",
                      "list":  [
                                   "开始全部任务"
                               ],
