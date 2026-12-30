@@ -1,30 +1,16 @@
 {
   "activity": {
-    "tip": "淘宝多活动纯净版\n更新时间：2026-12-30 18:16\n赚金币:12 | 芭芭农场:4\n共 16 条待完成",
+    "tip": "淘宝多活动纯净版\n更新时间：2026-12-30 18:18\n赚金币:12 | 芭芭农场:4\n共 16 条待完成",
     "vvv": 1,
     "shortcut": "",
     "list": [
-      "开始全部任务",
-      "只跑赚金币 (12条)",
-      "只跑芭芭农场 (4条)"
+      "开始全部任务"
     ],
     "mapping": {
       "开始全部任务": {
-        "type": "task2",
+        "type": "task",
         "key": [
           "赚金币",
-          "芭芭农场"
-        ]
-      },
-      "只跑赚金币 (12条)": {
-        "type": "task2",
-        "key": [
-          "赚金币"
-        ]
-      },
-      "只跑芭芭农场 (4条)": {
-        "type": "task2",
-        "key": [
           "芭芭农场"
         ]
       }
@@ -49,7 +35,7 @@
         "scheme": "taobao://m.taobao.com/tbopen/index.html?h5Url=",
         "baseurl": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=占位参数1&sceneId=占位参数3&hd_from_id=占位参数4&implId=占位参数2",
         "wait": 17,
-        "mainIndex": 3,
+        "mainIndex": 1,
         "before": [],
         "item": [
           "79626 other_1459_0_79626_5 5365 100089",
@@ -77,7 +63,7 @@
         "scheme": "taobao://m.taobao.com/tbopen/index.html?h5Url=",
         "baseurl": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=占位参数1&sceneId=占位参数3&hd_from_id=占位参数4&implId=占位参数2",
         "wait": 17,
-        "mainIndex": 3,
+        "mainIndex": 1,
         "before": [],
         "item": [
           "43394 other_1395_1027006_43394_6 4973 100085",
