@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 00:00",
+  "updated_at": "2026-12-30 12:00",
   "main": "https://m.taobao.com",
   "default_wait": 15,
   "tasks": [
@@ -101,8 +101,8 @@
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 玩三国冰河时代游戏 (103338)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=103338&sceneId=5365&hd_from_id=100089&implId=other_1459_3267022_103338_0",
+      "name": "[赚金币] 玩一玩修仙小游戏 (103338)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=103338&sceneId=5365&hd_from_id=100089&implId=other_1459_3352004_103338_0",
       "wait": 10
     },
     {
@@ -245,8 +245,8 @@
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 看看你关注店铺的优惠 (95175)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=95175&sceneId=9623&hd_from_id=100089&implId=count_1459_3061003_95175_0",
+      "name": "[赚金币] 看看你关注的新品动态 (95175)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=95175&sceneId=9623&hd_from_id=100089&implId=count_1459_3019002_95175_0",
       "wait": 10
     },
     {
@@ -581,12 +581,6 @@
     },
     {
       "group": "芭芭农场",
-      "name": "[芭芭农场] 逛一逛得外卖红包 (100837)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=100837&sceneId=5387&hd_from_id=100085&implId=count_1459_3189025_100837_0",
-      "wait": 10
-    },
-    {
-      "group": "芭芭农场",
       "name": "[芭芭农场] 浏览国货严选红包抵扣 (107708)",
       "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=107708&sceneId=5387&hd_from_id=100085&implId=other_1459_3433002_107708_0",
       "wait": 10
@@ -605,8 +599,14 @@
     },
     {
       "group": "芭芭农场",
-      "name": "[芭芭农场] 领肥料小提示 (45289)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=45289&sceneId=5387&hd_from_id=100085&implId=other_2207_0_45289_0",
+      "name": "[芭芭农场] 领肥料礼包 (45292)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=45292&sceneId=5387&hd_from_id=100085&implId=other_2205_0_45292_0",
+      "wait": 10
+    },
+    {
+      "group": "芭芭农场",
+      "name": "[芭芭农场] 领肥料礼包 (45292)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=45292&sceneId=6616&hd_from_id=100085&implId=other_2205_0_45292_0",
       "wait": 10
     },
     {
@@ -623,8 +623,14 @@
     },
     {
       "group": "芭芭农场",
-      "name": "[芭芭农场] 逛逛淘宝芭芭农场 (56158)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=56158&sceneId=6616&hd_from_id=100085&implId=other_1459_1465026_56158_0",
+      "name": "[芭芭农场] 小组件来访奖励 (50886)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=50886&sceneId=6616&hd_from_id=100085&implId=other_1459_1_50886_0",
+      "wait": 10
+    },
+    {
+      "group": "芭芭农场",
+      "name": "[芭芭农场] 逛逛淘宝芭芭农场 (56157)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=56157&sceneId=6616&hd_from_id=100085&implId=other_1459_1469016_56157_0",
       "wait": 10
     },
     {
@@ -661,12 +667,6 @@
       "group": "芭芭农场",
       "name": "[芭芭农场] 聚合奖励任务 (71199)",
       "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=71199&sceneId=6616&hd_from_id=100085&implId=other_1459_1_71199_0",
-      "wait": 10
-    },
-    {
-      "group": "芭芭农场",
-      "name": "[芭芭农场] 去闲鱼币领现金红包 (71790)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=71790&sceneId=5387&hd_from_id=100085&implId=other_1459_481002_71790_0",
       "wait": 10
     },
     {
@@ -725,14 +725,20 @@
     },
     {
       "group": "芭芭农场",
+      "name": "[芭芭农场] 拍立淘逛感兴趣的宝贝 (81209)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=81209&sceneId=5387&hd_from_id=100085&implId=count_1459_3298005_81209_0",
+      "wait": 10
+    },
+    {
+      "group": "芭芭农场",
       "name": "[芭芭农场] 聚合奖励任务 (82409)",
       "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=82409&sceneId=6616&hd_from_id=100085&implId=other_1459_1_82409_0",
       "wait": 10
     },
     {
       "group": "芭芭农场",
-      "name": "[芭芭农场] 首页来访奖励 (82410)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=82410&sceneId=6616&hd_from_id=100085&implId=other_1459_2163010_82410_0",
+      "name": "[芭芭农场] 首页来访奖励 (82411)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=82411&sceneId=6616&hd_from_id=100085&implId=other_1459_2163010_82411_0",
       "wait": 10
     },
     {
@@ -757,18 +763,6 @@
       "group": "芭芭农场",
       "name": "[芭芭农场] 来访有奖 (84877)",
       "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=84877&sceneId=6616&hd_from_id=100085&implId=other_1459_2163010_84877_0",
-      "wait": 10
-    },
-    {
-      "group": "芭芭农场",
-      "name": "[芭芭农场] 小组件来访奖励 (88323)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=88323&sceneId=6616&hd_from_id=100085&implId=other_1459_1_88323_0",
-      "wait": 10
-    },
-    {
-      "group": "芭芭农场",
-      "name": "[芭芭农场] 看精彩视频去提现 (92055)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=92055&sceneId=5387&hd_from_id=100085&implId=other_1459_2844001_92055_0",
       "wait": 10
     },
     {
@@ -803,8 +797,8 @@
     },
     {
       "group": "芭芭农场",
-      "name": "[芭芭农场] 试玩西游降妖小游戏 (96681)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=96681&sceneId=5387&hd_from_id=100085&implId=other_1459_3665004_96681_0",
+      "name": "[芭芭农场] 去三国冰河时代玩一玩 (96681)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=96681&sceneId=5387&hd_from_id=100085&implId=other_1459_3405002_96681_0",
       "wait": 10
     },
     {
@@ -829,12 +823,6 @@
       "group": "芭芭农场",
       "name": "[芭芭农场] 来访奖励 (98158)",
       "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98158&sceneId=6616&hd_from_id=100085&implId=other_1459_3022004_98158_0",
-      "wait": 10
-    },
-    {
-      "group": "芭芭农场",
-      "name": "[芭芭农场] 点点淘宝店铺领红包 (99031)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=99031&sceneId=5387&hd_from_id=100085&implId=other_1459_3153004_99031_0",
       "wait": 10
     },
     {
