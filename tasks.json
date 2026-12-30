@@ -1,96 +1,78 @@
 {
-  "updated_at": "2026-12-30 18:13",
+  "updated_at": "2026-12-30 18:15",
   "main": "https://m.taobao.com",
   "default_wait": 15,
   "tasks": [
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79626) [1/6]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_4",
+      "name": "[赚金币] 浏览超多好物 (79626) [1/5]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_5",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79084) [1/5]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_5",
+      "name": "[赚金币] 浏览超多好物 (79084) [1/4]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_6",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [1/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_8",
+      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [1/3]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_9",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79626) [2/6]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_4",
+      "name": "[赚金币] 浏览超多好物 (79626) [2/5]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_6",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79084) [2/5]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_5",
+      "name": "[赚金币] 浏览超多好物 (79084) [2/4]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_7",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [2/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_8",
+      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [2/3]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_10",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79626) [3/6]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_4",
+      "name": "[赚金币] 浏览超多好物 (79626) [3/5]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_7",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79084) [3/5]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_5",
+      "name": "[赚金币] 浏览超多好物 (79084) [3/4]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_8",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [3/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_8",
+      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [3/3]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_11",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79626) [4/6]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_4",
+      "name": "[赚金币] 浏览超多好物 (79626) [4/5]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_8",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79084) [4/5]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_5",
+      "name": "[赚金币] 浏览超多好物 (79084) [4/4]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_9",
       "wait": 17
     },
     {
       "group": "赚金币",
-      "name": "[赚金币] 逛清单，每15秒30金币 (98688) [4/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=98688&sceneId=9623&hd_from_id=100089&implId=other_1459_3061002_98688_8",
-      "wait": 17
-    },
-    {
-      "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79626) [5/6]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_4",
-      "wait": 17
-    },
-    {
-      "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79084) [5/5]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79084&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79084_5",
-      "wait": 17
-    },
-    {
-      "group": "赚金币",
-      "name": "[赚金币] 浏览超多好物 (79626) [6/6]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_4",
+      "name": "[赚金币] 浏览超多好物 (79626) [5/5]",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=79626&sceneId=5365&hd_from_id=100089&implId=other_1459_0_79626_9",
       "wait": 17
     },
     {
@@ -102,19 +84,19 @@
     {
       "group": "芭芭农场",
       "name": "[芭芭农场] 浏览得奖励 (43394) [2/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=43394&sceneId=4973&hd_from_id=100085&implId=other_1395_1027006_43394_6",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=43394&sceneId=4973&hd_from_id=100085&implId=other_1395_1027006_43394_7",
       "wait": 17
     },
     {
       "group": "芭芭农场",
       "name": "[芭芭农场] 浏览得奖励 (43394) [3/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=43394&sceneId=4973&hd_from_id=100085&implId=other_1395_1027006_43394_6",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=43394&sceneId=4973&hd_from_id=100085&implId=other_1395_1027006_43394_8",
       "wait": 17
     },
     {
       "group": "芭芭农场",
       "name": "[芭芭农场] 浏览得奖励 (43394) [4/4]",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=43394&sceneId=4973&hd_from_id=100085&implId=other_1395_1027006_43394_6",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=43394&sceneId=4973&hd_from_id=100085&implId=other_1395_1027006_43394_9",
       "wait": 17
     }
   ]
