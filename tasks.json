@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:19",
+  "updated_at": "2026-12-30 16:27",
   "main": "https://m.taobao.com",
   "default_wait": 15,
   "tasks": [
@@ -299,8 +299,8 @@
     },
     {
       "group": "芭芭农场",
-      "name": "[芭芭农场] 玩一玩末日生存游戏 (90316)",
-      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=90316&sceneId=5387&hd_from_id=100085&implId=count_1459_3154009_90316_0",
+      "name": "[芭芭农场] 玩一玩妖怪金手指 (90316)",
+      "url": "https://pages.tmall.com/wow/go/mx-growth/undertake/3d47a29c22504699886d09f9b7a5a067?disableNav=YES&deliveryId=90316&sceneId=5387&hd_from_id=100085&implId=other_1459_3409008_90316_0",
       "wait": 10
     },
     {
