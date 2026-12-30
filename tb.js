@@ -75,7 +75,16 @@ function run() {
           tpl = tpl.replace(/占位参数3/g, parts[2] || '5365');
           tpl = tpl.replace(/占位参数4/g, parts[4] || '100089');
           if (parts[3]) {
-            itemWait = Number(parts[3]) || defaultWait;
+            var parsedWait = Number(parts[3]);
+            if (parsedWait > 0 && parsedWait <= 120) {
+              itemWait = parsedWait;
+            } else if (!parts[4] && parsedWait >= 1000) {
+              tpl = baseUrl
+                .replace(/占位参数1/g, parts[0] || '')
+                .replace(/占位参数2/g, parts[1] || '')
+                .replace(/占位参数3/g, parts[2] || '5365')
+                .replace(/占位参数4/g, String(parts[3]));
+            }
           }
           itemUrl = wrapUrl(tpl, scheme);
         }
