@@ -2,6 +2,10 @@ function run() {
   var data = [];
   var TBOPEN = 'taobao://m.taobao.com/tbopen/index.html?h5Url=';
 
+  function randInt(min, max) {
+    return min + Math.floor(Math.random() * (max - min + 1));
+  }
+
   function calcDeltaDays(baseDateStr) {
     if (!baseDateStr) return 0;
     var m = String(baseDateStr).match(/(\d{4})-(\d{2})-(\d{2})/);
@@ -72,6 +76,14 @@ function run() {
   var deltaDays = calcDeltaDays(baseDate);
 
   var taskList = (DATA && DATA.activity && DATA.activity.taskList) || [];
+  if (typeof FUC !== 'undefined' && FUC && FUC.key) {
+    if (Array.isArray(FUC.key) && FUC.key.length > 0) {
+      taskList = FUC.key;
+    } else if (typeof FUC.key === 'string' && FUC.key) {
+      taskList = [FUC.key];
+    }
+  }
+
   var tasks = taskList.map(function (k) {
     return DATA.taskData && DATA.taskData[k];
   }).filter(Boolean);
@@ -165,18 +177,19 @@ function run() {
       : buckets.reduce(function (acc, b) { return acc.concat(b); }, []);
 
     if (expanded.length > 0 && mainUrl) {
-      data.push({ url: mainUrl, wait: 5 });
+      data.push({ url: mainUrl, wait: randInt(4, 7) });
     }
 
     expanded.forEach(function (step) {
       sinceMain += 1;
       var needMain = mainIndex > 0 && sinceMain >= mainIndex;
+      var jitter = randInt(0, 4);
       data.push({
         url: step.url,
-        wait: needMain ? step.wait + 3 : step.wait
+        wait: (needMain ? step.wait + 2 : step.wait) + jitter
       });
       if (needMain && mainUrl) {
-        data.push({ url: mainUrl, wait: 5 });
+        data.push({ url: mainUrl, wait: randInt(4, 8) });
         sinceMain = 0;
       }
     });
